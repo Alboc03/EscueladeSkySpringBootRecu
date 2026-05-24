@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  mi-api-rest:
+    image: alboc03/ski:v1
+    container_name: ski-container
+    ports:
+      - "8080:8080"
+    restart: always
